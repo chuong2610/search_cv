@@ -1,0 +1,13 @@
+azure-search-documents
+python-dotenv
+pydantic
+pydantic_settings
+openai
+requests
+azure-cosmos
+fastapi
+uvicorn
+python-multipart
+PyPDF2
+python-docx
+# textract
